@@ -1,5 +1,3 @@
 Welcome to the pspadhoc wiki!
 
-Is the text blow hidden?
-
->! Spolier Block
+Is the text blow hidden? >! Spoiler Block
